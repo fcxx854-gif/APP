@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Wasl" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#090e17</item>
+        <item name="android:navigationBarColor">#090e17</item>
+        <item name="android:windowBackground">#090e17</item>
+    </style>
+</resources>
